@@ -32,3 +32,7 @@ Windows 11 may hide the new icon behind the `^` arrow. Drag it onto the taskbar 
 1. Turn off **Start with Windows** in the menu, then choose **Exit**.
 2. Delete the folder `%LOCALAPPDATA%\DarkToggle` and the Start menu entry "Dark Toggle".
 3. Optionally, delete the registry key `HKEY_CURRENT_USER\Software\DarkToggle`.
+
+## License
+
+[MIT](LICENSE)
